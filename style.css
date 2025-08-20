@@ -1,0 +1,30 @@
+/*: borde inferior con una anchura de 2px, sólido y de color azul (#00F).*/
+h1{
+    border-bottom: 2px;
+    border-bottom: solid;
+    border-bottom-color: #00f;
+}
+
+/*borde completo con una anchura de 2px, sólido y de color gris (#AAA).*/
+h2{
+    border: 2px;
+    border: solid;
+    border-color: #AAA;
+
+}
+
+/*borde superior e inferior con una anchura de 4px, punteado y de color rojo (#F00)*/
+.punteado{
+    
+    border-bottom: dotted 2px;
+    border-top: dotted 2px;
+    border-bottom-color: #F00;
+    border-top-color: #F00;
+}
+
+/* borde completo con una anchura de 2px, con guiones y de color verde (#0F0).*/
+.guion{
+    border: 2px;
+    border-style: dashed;
+    border-color: #0F0;
+}
